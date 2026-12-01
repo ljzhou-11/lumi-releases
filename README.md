@@ -1,0 +1,75 @@
+# Lumi
+
+Formerly called 「AI 记忆存档」 (AI Memory Archive).
+
+Lumi quietly saves your Claude Code and Codex conversations as readable text files, and can also back up the raw data. When you switch computers or reinstall, the work you did with AI isn't lost.
+
+<p>
+  <a href="https://github.com/ljzhou-11/lumi-releases/releases/latest/download/Lumi-Mac.dmg"><b>⬇ Download for Mac</b></a>
+  &nbsp;·&nbsp;
+  Windows: coming soon
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ljzhou-11/lumi-releases/releases">All versions</a>
+</p>
+
+- **Mac**: Apple silicon (M1 or later), macOS 11 or later.
+- **Windows**: not available here yet.
+
+Lumi is still in testing.
+
+## What it does
+
+- Every 30 minutes, saves each Claude Code and Codex conversation as a Markdown file, organized by project and month.
+- Can also keep a weekly full backup of the raw data. It's off at first because each backup is large; turn it on in Settings.
+- Only adds, never deletes. If something looks wrong, Lumi tells you instead of overwriting.
+- Saves to a folder you choose on your computer. Lumi doesn't send your conversations anywhere.
+
+## Installing on Mac
+
+1. Download `Lumi-Mac.dmg`, open it, and drag **AI 记忆存档** into **Applications**. (The app inside still has its old name.)
+2. Open it from **Applications**, not from the disk image. If you open it straight from the disk image, it can't set up saving every 30 minutes.
+3. The app isn't notarized by Apple yet, so the first time macOS says it can't verify the app. Click **Done**.
+4. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to AI 记忆存档. Confirm with your password. You only do this once.
+5. Follow the setup and choose the folder where your archive goes.
+
+If macOS says the app **"is damaged and can't be opened"**, open Terminal, run the line below, then open the app again:
+
+```
+xattr -cr "/Applications/AI 记忆存档.app"
+```
+
+The Mac app doesn't update itself yet. Download the new version from this page when one comes out.
+
+---
+
+## 中文说明
+
+Lumi 原名「AI 记忆存档」。它会自动把你和 Claude Code、Codex 的聊天记录存成看得懂的文字档案，还可以备份原始数据。换电脑、重装系统时，和 AI 一起工作的过程不会丢。
+
+[**⬇ 下载 Mac 版**](https://github.com/ljzhou-11/lumi-releases/releases/latest/download/Lumi-Mac.dmg)　　Windows 版：即将推出
+
+目前还在测试中。
+
+- 每 30 分钟把每个对话存成一份 Markdown 文件，按项目和月份分好。
+- 还可以每周把原始数据完整备份一次。每份备份很大，所以一开始是关着的，需要时在「设置」里打开。
+- 只增不删。发现不对劲时会提醒你，不会覆盖旧档案。
+- 存在你自己选的文件夹里，不会把聊天内容发到任何地方。
+
+**Mac**（需要 M1 或更新的苹果芯片，macOS 11 或更新）：
+1. 打开 dmg，把「AI 记忆存档」拖进「应用程序」（里面的 app 还叫旧名字）。
+2. 从「应用程序」里打开，不要直接在 dmg 里打开，否则每 30 分钟自动存档设置不上。
+3. 第一次打开时，Mac 会提示无法验证这个 app，点「完成」。
+4. 到「系统设置 → 隐私与安全性」，往下翻，在「AI 记忆存档」旁边点「仍要打开」，输入开机密码确认。只需要做这一次。
+5. 按引导选一个存放档案的文件夹。
+
+如果提示 app「已损坏，无法打开」，打开「终端」，运行下面这一行，再重新打开 app：
+
+```
+xattr -cr "/Applications/AI 记忆存档.app"
+```
+
+Mac 版暂时不会自己更新，有新版本时要回这里重新下载。
+
+---
+
+This repository only hosts the installers. The source code is private.
